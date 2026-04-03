@@ -106,7 +106,7 @@
     "web3": "^1.7.0"
   },
   "devDependencies": {
-    "@0x/protocol-utils": "^1.4.0",
+    "@0x/protocol-utils": "^11.24.2",
     "@codechecks/client": "^0.1.10",
     "@metamask/eth-sig-util": "^4.0.0",
     "@openzeppelin/cli": "^2.8.2",
@@ -131,7 +131,7 @@
     "lint-staged": "^9.5.0",
     "prettier": "2.3.2",
     "prettier-plugin-solidity": "1.0.0-beta.17",
-    "sol2uml": "^1.1.25",
+    "sol2uml": "^2.5.26",
     "solhint": "3.0.0",
     "solhint-plugin-prettier": "0.0.4",
     "solidity-coverage": "0.7.5",
